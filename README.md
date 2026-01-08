@@ -6,15 +6,7 @@ A comprehensive web application for managing academic departments, including cou
 
 The Department Management System (DMS) is designed to streamline educational operations by providing a platform for course management, student enrollment, learning materials distribution, and administrative tasks. The application features role-based access controls, real-time updates, and a responsive user interface.
 
-## Live Applications
 
-- Frontend: <https://department-ms.vercel.app/>
-- API: <https://departmentms-1.onrender.com/>
-
-## Documentation
-
-- [Frontend Documentation](https://github.com/oyerohabib/departmentMS/blob/main/frontend/README.md)
-- [Backend Documentation](https://github.com/oyerohabib/departmentMS/blob/main/backend/README.md)
 
 ## Core Features
 
@@ -113,14 +105,3 @@ The Department Management System (DMS) is designed to streamline educational ope
 - Course material version control
 - Assignment creation and management
 
-## Contributing
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## License
-
-This project is licensed under the [MIT LICENSE](LICENSE).
